@@ -1,0 +1,77 @@
+<html>
+
+<head>
+    <title>To Beem</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+    <video playsinline autoplay muted loop poster="img/video-poster.jpg" id="bg-video">
+        <source src="video/hbd.mp4" type="video/mp4">
+        <source src="video/hbd.webm" type="video/webm">
+        Your browser does not support the video tag.
+    </video>
+    <div class="container">
+        <div class="row">
+            <div class="loader">
+                <button id="play">Start</button>
+            </div>
+        </div>
+    </div>
+    <audio class="song" controls loop>
+        <source src="music.mp3">
+        </source>
+        Your browser isn't invited for super fun audio time.
+    </audio>
+    <canvas id="confetti"></canvas>
+    <div class="main">
+        <div class="container pt-5">
+            <div class="row">
+
+                <div class="col-12 col-xl-6 mx-auto">
+                    <img src="img/banner.png" alt="">
+                </div>
+
+                <div class="col-12  text-center">
+                     <h1 id="happy-bday-text" class="typing-text"></h1>
+
+            <div class="image-slider">
+                <img id="slider-image" src="images/1.jpg" alt="รูปภาพความทรงจำ" class="fade-image"> 
+                <div class="slider-controls">
+                    <button id="prev-btn" aria-label="Previous Image"><i class="fas fa-chevron-left"></i></button>
+                    <button id="next-btn" aria-label="Next Image"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+            
+            <div class="message-container">
+                 <p class="message" id="intro-message" style="color: #fff; font-weight: 600; font-size: 18px;">
+                    ในวันพิเศษนี้ ขอให้มีความสุขในทุกๆวัน<br>
+                    และมีเงินทองเยอะ ๆ เลี้ยงพี่บ่อย ๆ
+                </p>
+            </div>
+           
+
+            <div id="passport-surprise" class="passport-container hidden">
+                <h3>ของขวัญปีนี้สำหรับเธอ!</h3>
+                <img src="passport.png" alt="Passport Surprise" class="passport-image">
+            </div>
+
+            <button id="surprise-button" class="hidden">เปิดเซอร์ไพรส์สุดท้าย!</button> 
+                </div>
+            </div>
+            <div class="col-12 col-xl-3 cake">
+                    <img src="img/cake.gif" alt="">
+                </div>
+        </div>
+        <img src="img/Balloon-Border.png" width="100%" class="balloon-border">
+    </div>
+</body>
+<script src="https://unpkg.com/magic-snowflakes/dist/snowflakes.min.js"></script>
+<script src="js/jquery.js"></script>
+<script src="js/typed.min.js"></script>
+<script src="js/script.js"></script>
+
+</html>

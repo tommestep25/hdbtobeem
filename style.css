@@ -1,0 +1,233 @@
+/* customizable snowflake styling */
+.loader button {
+    width: 50%;
+    height: 100px;
+    position: fixed;
+    left: 50%;
+    top: 45%;
+    transform: translateY(-50%);
+    transform: translateX(-50%);
+    background: center no-repeat #fff;
+    z-index: 9999999999999999999999;
+    font-size: 50px;
+    outline: none;
+    box-sizing: border-box;
+    border: none;
+    border-radius: .3em;
+    text-transform: uppercase;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .16), 0 3px 6px rgba(110, 80, 20, .4),
+        inset 0 -2px 5px 1px rgba(139, 66, 8, 1),
+        inset 0 -1px 1px 3px rgba(250, 227, 133, 1);
+    background-image: linear-gradient(160deg, #a54e07, #b47e11, #fef1a2, #bc881b, #a54e07);
+    border: 1px solid #a55d07;
+    color: rgb(120, 50, 5);
+    text-shadow: 0 2px 2px rgba(250, 227, 133, 1);
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+    background-size: 100% 100%;
+    background-position: center;
+}
+
+.golden-btn:focus,
+.golden-btn:hover {
+    background-size: 150% 150%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23),
+        inset 0 -2px 5px 1px #b17d10,
+        inset 0 -1px 1px 3px rgba(250, 227, 133, 1);
+    border: 1px solid rgba(165, 93, 7, .6);
+    color: rgba(120, 50, 5, .8);
+}
+
+.golden-btn:active {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .16), 0 3px 6px rgba(110, 80, 20, .4),
+        inset 0 -2px 5px 1px #b17d10,
+        inset 0 -1px 1px 3px rgba(250, 227, 133, 1);
+}
+
+.loader {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+    background: url(img/back.png) center no-repeat #000;
+}
+
+.song {
+    display: none;
+}
+
+body {
+    background-color: #FFDAB9;
+}
+
+img {
+    width: 100%;
+}
+
+.balloon-border {
+    position: fixed;
+    top: 100%;
+    opacity: 0.5;
+    z-index: 99999999;
+}
+
+.area {
+    text-align: center;
+    font-size: 70px;
+    color: #C4515C;
+    letter-spacing: -7px;
+    font-weight: 700;
+    text-transform: uppercase;
+    animation: spin 2s ease-out infinite;
+    text-shadow: 0px 0px 5px #fff, 0px 0px 7px #fff;
+}
+
+#nae {
+    text-transform: capitalize;
+}
+
+#confetti {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotateZ(0);
+    }
+
+    25% {
+        transform: rotateZ(10deg);
+    }
+
+    50% {
+        transform: rotateZ(0deg);
+    }
+
+    75% {
+        transform: rotateZ(-10deg);
+    }
+}
+
+.type-wrap {
+    font-size: 25px;
+    color: #C4515C;
+
+}
+
+.cake {
+    transform: translateY(-50%);
+    transform: translateX(-50%);
+    left: 50%;
+    position: absolute;
+}
+.image-slider {
+    position: relative;
+    width: 90%;
+    max-width: 500px; /* ลดขนาดสูงสุดของ Slider */
+    height: 400px; /* ลดความสูงของ Slider */
+    margin: 30px auto;
+    border-radius: 15px; 
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border: 5px solid #C4515C; /* ใช้สีแดงจากธีมเดิม */
+}
+
+#slider-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* ทำให้รูปภาพเต็มพื้นที่โดยไม่ผิดสัดส่วน */
+    transition: opacity 0.5s ease-in-out; 
+}
+
+.slider-controls {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    z-index: 20;
+}
+
+.slider-controls button {
+    background-color: rgba(255, 255, 255, 0.5); 
+    color: #C4515C; 
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: background-color 0.3s;
+}
+
+.slider-controls button:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+.hidden{
+    display: none !important;
+}
+#bg-video {
+    position: fixed; /* ตรึงวิดีโอไว้กับ viewport */
+    right: 25%;
+    bottom: 0;
+    min-width: 50%; 
+    min-height: 50%;
+    width: auto;
+    height: auto;
+    z-index: -100; /* ดึงไปด้านหลังสุด */
+    background-size: cover;
+    overflow: hidden;
+}
+#surprise-button {
+    /* 1. Base & Layout */
+    display: inline-block;
+    padding: 18px 45px;
+    margin-top: 40px; /* เว้นระยะจากองค์ประกอบด้านบน */
+    font-size: 1.4em; /* ตัวอักษรใหญ่และเด่นชัด */
+    font-weight: 700;
+    text-transform: uppercase;
+    
+    /* 2. Style & Color (Rose Gold Gradient) */
+    color: #fff; /* สีขาวสำหรับตัวอักษร */
+    border: none;
+    border-radius: 50px; /* ทำให้โค้งมนคล้ายริบบิ้น */
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    
+    /* Gradient พื้นหลัง */
+    background: linear-gradient(135deg, #ff8c94 0%, #ff4081 50%, #e91e63 100%);
+    background-size: 200% auto; /* เตรียมสำหรับ Hover Animation */
+
+    /* 3. Shadow & Depth (เพิ่มมิติ) */
+    box-shadow: 
+        0 8px 15px rgba(255, 64, 129, 0.4), /* Shadow สีชมพูหลัก */
+        inset 0 -4px 6px rgba(0, 0, 0, 0.2); /* Shadow ด้านล่างเพิ่มความลึก */
+}
+
+/* Hover State (เมื่อชี้เมาส์) */
+#surprise-button:hover {
+    /* เลื่อน Gradient เพื่อสร้าง Animation วิบวับ */
+    background-position: right center; 
+    /* ยกปุ่มขึ้นเล็กน้อย */
+    transform: translateY(-5px);
+    /* Shadow ใหญ่ขึ้นและชัดเจนขึ้น */
+    box-shadow: 
+        0 12px 25px rgba(255, 64, 129, 0.6),
+        inset 0 -4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Active State (เมื่อคลิก) */
+#surprise-button:active {
+    /* กดปุ่มลงไป */
+    transform: translateY(-1px);
+    box-shadow: 
+        0 4px 8px rgba(255, 64, 129, 0.3),
+        inset 0 2px 4px rgba(0, 0, 0, 0.3); /* Inset Shadow ให้ดูเหมือนถูกกด */
+}
